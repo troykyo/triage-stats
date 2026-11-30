@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T13:08:05+01:00",
+  "generated_at": "2026-11-30T13:18:14+01:00",
   "last_cycle_hours_ago": 0.0,
   "last_digest_hours_ago": 0.0,
   "history_size": 100,
   "run": {
-    "triaged": 1,
+    "triaged": 3,
     "drafts": 0,
     "needs_reply": 0,
     "sensitive": 0
   },
   "by_label": {
-    "URGENT": 10,
-    "GENERAL": 40,
+    "URGENT": 9,
+    "GENERAL": 39,
     "SENSITIVE": 0,
-    "SPAM": 50
+    "SPAM": 52
   },
   "routing": {
     "drafted": 100,
@@ -23,12 +23,12 @@
   },
   "security": {
     "injection_flagged": 0,
-    "pii_detected": 5
+    "pii_detected": 4
   },
   "received": {
-    "today": 55,
+    "today": 56,
     "yesterday": 59,
-    "week_to_date": 55,
+    "week_to_date": 56,
     "daily_7d": [
       {
         "day": "2026-11-24",
@@ -56,7 +56,7 @@
       },
       {
         "day": "2026-11-30",
-        "n": 55
+        "n": 56
       }
     ],
     "available": true
@@ -64,10 +64,10 @@
   "weekly": {
     "available": true,
     "current_week": 48,
-    "this_week_total": 408,
+    "this_week_total": 410,
     "same_week_prior_avg": 518.7,
-    "vs_prior_pct": -21.3,
-    "year_to_date": 21230,
+    "vs_prior_pct": -21.0,
+    "year_to_date": 21232,
     "years": {
       "2026": [
         346,
@@ -117,7 +117,7 @@
         508,
         486,
         578,
-        408,
+        410,
         0,
         0,
         0,
