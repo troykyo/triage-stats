@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-03T10:00:42+01:00",
+  "generated_at": "2026-12-04T00:00:11+01:00",
   "last_cycle_hours_ago": 0.0,
-  "last_digest_hours_ago": 0.0,
+  "last_digest_hours_ago": 6.17,
   "history_size": 100,
   "run": {
-    "triaged": 44,
+    "triaged": 0,
     "drafts": 0,
-    "needs_reply": 7,
-    "sensitive": 2
+    "needs_reply": 0,
+    "sensitive": 0
   },
   "by_label": {
-    "URGENT": 18,
-    "GENERAL": 50,
+    "URGENT": 15,
+    "GENERAL": 45,
     "SENSITIVE": 0,
-    "SPAM": 32
+    "SPAM": 40
   },
   "routing": {
     "drafted": 100,
@@ -23,17 +23,13 @@
   },
   "security": {
     "injection_flagged": 0,
-    "pii_detected": 7
+    "pii_detected": 4
   },
   "received": {
-    "today": 25,
-    "yesterday": 128,
-    "week_to_date": 382,
+    "today": 0,
+    "yesterday": 108,
+    "week_to_date": 459,
     "daily_7d": [
-      {
-        "day": "2026-11-27",
-        "n": 127
-      },
       {
         "day": "2026-11-28",
         "n": 59
@@ -48,15 +44,19 @@
       },
       {
         "day": "2026-12-01",
-        "n": 110
+        "n": 107
       },
       {
         "day": "2026-12-02",
-        "n": 128
+        "n": 125
       },
       {
         "day": "2026-12-03",
-        "n": 25
+        "n": 108
+      },
+      {
+        "day": "2026-12-04",
+        "n": 0
       }
     ],
     "available": true
@@ -64,10 +64,10 @@
   "weekly": {
     "available": true,
     "current_week": 49,
-    "this_week_total": 25,
+    "this_week_total": 108,
     "same_week_prior_avg": 432.0,
-    "vs_prior_pct": -94.2,
-    "year_to_date": 21548,
+    "vs_prior_pct": -75.0,
+    "year_to_date": 21625,
     "years": {
       "2026": [
         346,
@@ -117,8 +117,8 @@
         508,
         485,
         577,
-        706,
-        25,
+        700,
+        108,
         0,
         0,
         0
