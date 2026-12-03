@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T19:08:13+01:00",
+  "generated_at": "2026-12-03T10:00:42+01:00",
   "last_cycle_hours_ago": 0.0,
   "last_digest_hours_ago": 0.0,
   "history_size": 100,
   "run": {
-    "triaged": 0,
+    "triaged": 44,
     "drafts": 0,
-    "needs_reply": 0,
-    "sensitive": 0
+    "needs_reply": 7,
+    "sensitive": 2
   },
   "by_label": {
-    "URGENT": 14,
-    "GENERAL": 42,
+    "URGENT": 18,
+    "GENERAL": 50,
     "SENSITIVE": 0,
-    "SPAM": 44
+    "SPAM": 32
   },
   "routing": {
     "drafted": 100,
@@ -23,25 +23,13 @@
   },
   "security": {
     "injection_flagged": 0,
-    "pii_detected": 5
+    "pii_detected": 7
   },
   "received": {
-    "today": 105,
-    "yesterday": 56,
-    "week_to_date": 105,
+    "today": 25,
+    "yesterday": 128,
+    "week_to_date": 382,
     "daily_7d": [
-      {
-        "day": "2026-11-24",
-        "n": 99
-      },
-      {
-        "day": "2026-11-25",
-        "n": 102
-      },
-      {
-        "day": "2026-11-26",
-        "n": 108
-      },
       {
         "day": "2026-11-27",
         "n": 127
@@ -52,22 +40,34 @@
       },
       {
         "day": "2026-11-29",
-        "n": 56
+        "n": 55
       },
       {
         "day": "2026-11-30",
-        "n": 105
+        "n": 119
+      },
+      {
+        "day": "2026-12-01",
+        "n": 110
+      },
+      {
+        "day": "2026-12-02",
+        "n": 128
+      },
+      {
+        "day": "2026-12-03",
+        "n": 25
       }
     ],
     "available": true
   },
   "weekly": {
     "available": true,
-    "current_week": 48,
-    "this_week_total": 456,
-    "same_week_prior_avg": 518.7,
-    "vs_prior_pct": -12.1,
-    "year_to_date": 21275,
+    "current_week": 49,
+    "this_week_total": 25,
+    "same_week_prior_avg": 432.0,
+    "vs_prior_pct": -94.2,
+    "year_to_date": 21548,
     "years": {
       "2026": [
         346,
@@ -115,10 +115,10 @@
         402,
         340,
         508,
-        486,
-        578,
-        456,
-        0,
+        485,
+        577,
+        706,
+        25,
         0,
         0,
         0
