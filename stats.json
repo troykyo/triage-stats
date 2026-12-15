@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:00:06+01:00",
+  "generated_at": "2026-12-16T00:00:07+01:00",
   "last_cycle_hours_ago": 0.0,
   "last_digest_hours_ago": 6.17,
   "history_size": 100,
@@ -10,10 +10,10 @@
     "sensitive": 0
   },
   "by_label": {
-    "URGENT": 11,
-    "GENERAL": 54,
+    "URGENT": 12,
+    "GENERAL": 65,
     "SENSITIVE": 0,
-    "SPAM": 35
+    "SPAM": 23
   },
   "routing": {
     "drafted": 100,
@@ -23,24 +23,20 @@
   },
   "security": {
     "injection_flagged": 0,
-    "pii_detected": 2
+    "pii_detected": 0
   },
   "received": {
     "today": 0,
-    "yesterday": 102,
-    "week_to_date": 102,
+    "yesterday": 95,
+    "week_to_date": 194,
     "daily_7d": [
       {
-        "day": "2026-12-09",
-        "n": 89
-      },
-      {
         "day": "2026-12-10",
-        "n": 118
+        "n": 117
       },
       {
         "day": "2026-12-11",
-        "n": 103
+        "n": 102
       },
       {
         "day": "2026-12-12",
@@ -48,14 +44,18 @@
       },
       {
         "day": "2026-12-13",
-        "n": 36
+        "n": 35
       },
       {
         "day": "2026-12-14",
-        "n": 102
+        "n": 99
       },
       {
         "day": "2026-12-15",
+        "n": 95
+      },
+      {
+        "day": "2026-12-16",
         "n": 0
       }
     ],
@@ -64,10 +64,10 @@
   "weekly": {
     "available": true,
     "current_week": 50,
-    "this_week_total": 407,
+    "this_week_total": 496,
     "same_week_prior_avg": 479.3,
-    "vs_prior_pct": -15.1,
-    "year_to_date": 22551,
+    "vs_prior_pct": 3.5,
+    "year_to_date": 22630,
     "years": {
       "2026": [
         346,
@@ -101,25 +101,25 @@
         359,
         277,
         347,
-        322,
+        321,
         386,
         551,
-        546,
-        600,
-        560,
+        545,
+        599,
+        559,
         612,
         531,
-        508,
+        507,
         445,
-        402,
+        401,
         402,
         340,
         508,
         484,
         575,
-        694,
-        637,
-        407,
+        692,
+        635,
+        496,
         0,
         0
       ],
