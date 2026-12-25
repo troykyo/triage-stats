@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T00:00:07+01:00",
+  "generated_at": "2026-12-25T15:00:04+01:00",
   "last_cycle_hours_ago": 0.0,
-  "last_digest_hours_ago": 6.17,
+  "last_digest_hours_ago": 0.17,
   "history_size": 100,
   "run": {
     "triaged": 0,
@@ -11,9 +11,9 @@
   },
   "by_label": {
     "URGENT": 6,
-    "GENERAL": 21,
+    "GENERAL": 42,
     "SENSITIVE": 0,
-    "SPAM": 73
+    "SPAM": 52
   },
   "routing": {
     "drafted": 100,
@@ -23,51 +23,51 @@
   },
   "security": {
     "injection_flagged": 0,
-    "pii_detected": 3
+    "pii_detected": 1
   },
   "received": {
-    "today": 0,
-    "yesterday": 34,
-    "week_to_date": 0,
+    "today": 20,
+    "yesterday": 58,
+    "week_to_date": 295,
     "daily_7d": [
       {
-        "day": "2026-12-15",
-        "n": 93
-      },
-      {
-        "day": "2026-12-16",
-        "n": 116
-      },
-      {
-        "day": "2026-12-17",
-        "n": 120
-      },
-      {
-        "day": "2026-12-18",
-        "n": 125
-      },
-      {
         "day": "2026-12-19",
-        "n": 32
+        "n": 29
       },
       {
         "day": "2026-12-20",
-        "n": 34
+        "n": 30
       },
       {
         "day": "2026-12-21",
-        "n": 0
+        "n": 73
+      },
+      {
+        "day": "2026-12-22",
+        "n": 57
+      },
+      {
+        "day": "2026-12-23",
+        "n": 87
+      },
+      {
+        "day": "2026-12-24",
+        "n": 58
+      },
+      {
+        "day": "2026-12-25",
+        "n": 20
       }
     ],
     "available": true
   },
   "weekly": {
     "available": true,
-    "current_week": 51,
-    "this_week_total": 311,
-    "same_week_prior_avg": 465.3,
-    "vs_prior_pct": -33.2,
-    "year_to_date": 23042,
+    "current_week": 52,
+    "this_week_total": 78,
+    "same_week_prior_avg": 237.7,
+    "vs_prior_pct": -67.2,
+    "year_to_date": 23284,
     "years": {
       "2026": [
         346,
@@ -114,14 +114,14 @@
         401,
         402,
         340,
-        508,
+        507,
         483,
         575,
         691,
-        633,
-        601,
-        311,
-        0
+        628,
+        596,
+        486,
+        78
       ],
       "2025": [
         307,
